@@ -2,9 +2,15 @@
 
 > A production-grade Agent Skill and AI Web instruction set for processing, analyzing, summarizing, and generating office documents (PDF, Word, Excel) with extreme token efficiency, executive-grade communication discipline, and zero-hallucination citation fidelity.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Agent Skill Ready](https://img.shields.io/badge/Agent_Skill-Antigravity-orange.svg)](#usage)
-[![Sole Author Policy](https://img.shields.io/badge/Git_Attribution-Sole_Author-green.svg)](#git-commit--sole-author-policy)
+[![GitHub Stars](https://img.shields.io/github/stars/Henry-19/office-doc-intelligence?style=for-the-badge&logo=github)](https://github.com/Henry-19/office-doc-intelligence)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![skills.sh](https://img.shields.io/badge/skills.sh-Compatible-0a0a0a.svg?style=for-the-badge)](https://skills.sh)
+
+## ⚡ Quick Install
+
+```bash
+npx skills add Henry-19/office-doc-intelligence -g
+```
 
 ---
 
